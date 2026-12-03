@@ -45,7 +45,7 @@ achievements:
 <div align="center">
 
 <!-- STATS:START -->
-`🗂️ 36 public repos` `⭐ 33 stars earned` `👥 16 followers`
+`🗂️ 36 public repos` `⭐ 38 stars earned` `👥 17 followers`
 <!-- STATS:END -->
 
 </div>
@@ -64,7 +64,7 @@ Catches readback errors between air traffic controllers and pilots, using Meta's
 <td width="50%" valign="top">
 
 #### 🔹 [FruitFlyBrain](https://github.com/ROHITCRAFTSYT/FruitFlyBrain)
-`HTML` · ⭐ 5 · updated today
+`HTML` · ⭐ 6 · updated today
 
 Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible projects: network analysis, simulation, 3D viz, and trained ML models (cell-type classification 88%, link prediction 0.97 AUC)
 
@@ -74,7 +74,7 @@ Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible project
 <td width="50%" valign="top">
 
 #### 🔹 [difflab](https://github.com/ROHITCRAFTSYT/difflab)
-`Python` · updated yesterday
+`Python` · updated 3d ago
 
 Production-grade diffusion model toolkit: fine-tuning, class-conditioned generation, DDIM inversion, and audio diffusion.
 
@@ -82,7 +82,7 @@ Production-grade diffusion model toolkit: fine-tuning, class-conditioned generat
 <td width="50%" valign="top">
 
 #### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
-`Python` · updated yesterday
+`Python` · updated 3d ago
 
 Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
 
@@ -92,7 +92,7 @@ Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollam
 <td width="50%" valign="top">
 
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated yesterday
+`Python` · updated 3d ago
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
@@ -100,7 +100,7 @@ Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices 
 <td width="50%" valign="top">
 
 #### 🔹 [patra](https://github.com/ROHITCRAFTSYT/patra)
-`Python` · updated yesterday
+`Python` · updated 3d ago
 
 Show me the paper, I'll read it out: voice-first help with official papers in Tamil, Hindi and English (India Runs on Voice 2026)
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.4%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 02 Dec 2026 01:19:53 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Thu, 03 Dec 2026 06:20:13 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

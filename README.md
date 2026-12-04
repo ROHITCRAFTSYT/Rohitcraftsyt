@@ -45,7 +45,7 @@ achievements:
 <div align="center">
 
 <!-- STATS:START -->
-`🗂️ 36 public repos` `⭐ 38 stars earned` `👥 17 followers`
+`🗂️ 34 public repos` `⭐ 38 stars earned` `👥 17 followers`
 <!-- STATS:END -->
 
 </div>
@@ -73,18 +73,18 @@ Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible project
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [difflab](https://github.com/ROHITCRAFTSYT/difflab)
-`Python` · updated 3d ago
+#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
+`Python` · updated today
 
-Production-grade diffusion model toolkit: fine-tuning, class-conditioned generation, DDIM inversion, and audio diffusion.
+Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
-`Python` · updated 3d ago
+#### 🔹 [difflab](https://github.com/ROHITCRAFTSYT/difflab)
+`Python` · updated yesterday
 
-Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
+Production-grade diffusion model toolkit: fine-tuning, class-conditioned generation, DDIM inversion, and audio diffusion.
 
 </td>
 </tr>
@@ -92,7 +92,7 @@ Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollam
 <td width="50%" valign="top">
 
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated 3d ago
+`Python` · updated 4d ago
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
@@ -100,7 +100,7 @@ Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices 
 <td width="50%" valign="top">
 
 #### 🔹 [patra](https://github.com/ROHITCRAFTSYT/patra)
-`Python` · updated 3d ago
+`Python` · updated 4d ago
 
 Show me the paper, I'll read it out: voice-first help with official papers in Tamil, Hindi and English (India Runs on Voice 2026)
 
@@ -235,12 +235,12 @@ Real usage, aggregated across every public repo — computed automatically, not 
 
 <!-- LANG_BREAKDOWN:START -->
 ```text
-Python            █████████░░░░░░░░░  47.4%
-HTML              ████░░░░░░░░░░░░░░  20.1%
-TypeScript        ██░░░░░░░░░░░░░░░░  12.2%
-JavaScript        ██░░░░░░░░░░░░░░░░   9.0%
-Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.6%
-CSS               ░░░░░░░░░░░░░░░░░░   2.4%
+Python            █████████░░░░░░░░░  48.6%
+HTML              ████░░░░░░░░░░░░░░  20.5%
+TypeScript        ██░░░░░░░░░░░░░░░░  12.4%
+JavaScript        █░░░░░░░░░░░░░░░░░   7.5%
+Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.8%
+CSS               ░░░░░░░░░░░░░░░░░░   2.3%
 ```
 <!-- LANG_BREAKDOWN:END -->
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.4%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Thu, 03 Dec 2026 06:20:13 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Fri, 04 Dec 2026 14:22:49 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

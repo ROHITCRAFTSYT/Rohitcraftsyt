@@ -45,7 +45,7 @@ achievements:
 <div align="center">
 
 <!-- STATS:START -->
-`🗂️ 35 public repos` `⭐ 39 stars earned` `👥 17 followers`
+`🗂️ 39 public repos` `⭐ 39 stars earned` `👥 17 followers`
 <!-- STATS:END -->
 
 </div>
@@ -73,8 +73,26 @@ Catches readback errors between air traffic controllers and pilots, using Meta's
 <tr>
 <td width="50%" valign="top">
 
+#### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
+`Kotlin` · updated today
+
+Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
+`Python` · updated today
+
+Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### 🔹 [aura](https://github.com/ROHITCRAFTSYT/aura)
-`TypeScript` · updated today
+`TypeScript` · updated yesterday
 
 Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Code x AI hackathon)
 
@@ -82,27 +100,9 @@ Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Cod
 <td width="50%" valign="top">
 
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated today
+`Python` · updated yesterday
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🔹 [SOC-Triage-Gym](https://github.com/ROHITCRAFTSYT/SOC-Triage-Gym)
-`Python` · ⭐ 5 · updated yesterday
-
-A production-grade OpenEnv-compliant reinforcement learning environment simulating a Security Operations Center (SOC) analyst workflow.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
-`Python` · updated 3d ago
-
-Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
 
 </td>
 </tr>
@@ -235,12 +235,12 @@ Real usage, aggregated across every public repo — computed automatically, not 
 
 <!-- LANG_BREAKDOWN:START -->
 ```text
-Python            █████████░░░░░░░░░  48.6%
-HTML              ████░░░░░░░░░░░░░░  20.5%
-TypeScript        ██░░░░░░░░░░░░░░░░  12.4%
-JavaScript        █░░░░░░░░░░░░░░░░░   7.5%
-Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.8%
-CSS               ░░░░░░░░░░░░░░░░░░   2.3%
+Python            █████████░░░░░░░░░  49.6%
+HTML              ████░░░░░░░░░░░░░░  19.8%
+TypeScript        ██░░░░░░░░░░░░░░░░  12.0%
+JavaScript        █░░░░░░░░░░░░░░░░░   7.2%
+Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.6%
+CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 ```
 <!-- LANG_BREAKDOWN:END -->
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.3%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Sun, 13 Dec 2026 20:57:16 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Tue, 15 Dec 2026 00:40:02 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

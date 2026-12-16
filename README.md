@@ -45,7 +45,7 @@ achievements:
 <div align="center">
 
 <!-- STATS:START -->
-`🗂️ 39 public repos` `⭐ 39 stars earned` `👥 17 followers`
+`🗂️ 39 public repos` `⭐ 40 stars earned` `👥 17 followers`
 <!-- STATS:END -->
 
 </div>
@@ -82,7 +82,7 @@ Paath: an offline reading tutor that listens. Live word-by-word reading-fluency 
 <td width="50%" valign="top">
 
 #### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
-`Python` · updated today
+`Python` · updated yesterday
 
 Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
 
@@ -92,7 +92,7 @@ Benchmark, data and baselines for Readback-Guard: a small open model that catche
 <td width="50%" valign="top">
 
 #### 🔹 [aura](https://github.com/ROHITCRAFTSYT/aura)
-`TypeScript` · updated yesterday
+`TypeScript` · updated 2d ago
 
 Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Code x AI hackathon)
 
@@ -100,7 +100,7 @@ Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Cod
 <td width="50%" valign="top">
 
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated yesterday
+`Python` · updated 3d ago
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Tue, 15 Dec 2026 00:40:02 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 16 Dec 2026 01:56:32 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

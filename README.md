@@ -55,18 +55,18 @@ achievements:
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [FruitFlyBrain](https://github.com/ROHITCRAFTSYT/FruitFlyBrain)
-`HTML` · ⭐ 6 · updated today
-
-Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible projects: network analysis, simulation, 3D viz, and trained ML models (cell-type classification 88%, link prediction 0.97 AUC)
-
-</td>
-<td width="50%" valign="top">
-
 #### 🔹 [readback](https://github.com/ROHITCRAFTSYT/readback)
 `Python` · updated today
 
 Catches readback errors between air traffic controllers and pilots, using Meta's Muse models. Meta Global AI Developer Hackathon 2026.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔹 [FruitFlyBrain](https://github.com/ROHITCRAFTSYT/FruitFlyBrain)
+`HTML` · ⭐ 6 · updated today
+
+Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible projects: network analysis, simulation, 3D viz, and trained ML models (cell-type classification 88%, link prediction 0.97 AUC)
 
 </td>
 </tr>
@@ -74,7 +74,7 @@ Catches readback errors between air traffic controllers and pilots, using Meta's
 <td width="50%" valign="top">
 
 #### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
-`Kotlin` · updated today
+`Kotlin` · updated yesterday
 
 Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
 
@@ -82,7 +82,7 @@ Paath: an offline reading tutor that listens. Live word-by-word reading-fluency 
 <td width="50%" valign="top">
 
 #### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
-`Python` · updated yesterday
+`Python` · updated 2d ago
 
 Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
 
@@ -92,7 +92,7 @@ Benchmark, data and baselines for Readback-Guard: a small open model that catche
 <td width="50%" valign="top">
 
 #### 🔹 [aura](https://github.com/ROHITCRAFTSYT/aura)
-`TypeScript` · updated 2d ago
+`TypeScript` · updated 3d ago
 
 Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Code x AI hackathon)
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 16 Dec 2026 01:56:32 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 16 Dec 2026 16:44:18 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

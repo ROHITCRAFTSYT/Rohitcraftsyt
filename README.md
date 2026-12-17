@@ -55,6 +55,24 @@ achievements:
 <tr>
 <td width="50%" valign="top">
 
+#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
+`Python` · updated today
+
+Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
+`Python` · updated today
+
+Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 #### 🔹 [readback](https://github.com/ROHITCRAFTSYT/readback)
 `Python` · updated today
 
@@ -74,35 +92,17 @@ Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible project
 <td width="50%" valign="top">
 
 #### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
-`Kotlin` · updated yesterday
+`Kotlin` · updated today
 
 Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
-`Python` · updated 2d ago
-
-Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### 🔹 [aura](https://github.com/ROHITCRAFTSYT/aura)
 `TypeScript` · updated 3d ago
 
 Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Code x AI hackathon)
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated 3d ago
-
-Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
 </td>
 </tr>
@@ -235,11 +235,11 @@ Real usage, aggregated across every public repo — computed automatically, not 
 
 <!-- LANG_BREAKDOWN:START -->
 ```text
-Python            █████████░░░░░░░░░  49.6%
-HTML              ████░░░░░░░░░░░░░░  19.8%
-TypeScript        ██░░░░░░░░░░░░░░░░  12.0%
+Python            █████████░░░░░░░░░  49.0%
+HTML              ████░░░░░░░░░░░░░░  19.6%
+TypeScript        ██░░░░░░░░░░░░░░░░  11.8%
 JavaScript        █░░░░░░░░░░░░░░░░░   7.2%
-Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.6%
+Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.5%
 CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 ```
 <!-- LANG_BREAKDOWN:END -->
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 16 Dec 2026 16:44:18 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Thu, 17 Dec 2026 12:26:49 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

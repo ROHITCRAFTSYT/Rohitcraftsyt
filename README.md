@@ -55,22 +55,12 @@ achievements:
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
-`Python` · updated today
+#### 🔹 [FruitFlyBrain](https://github.com/ROHITCRAFTSYT/FruitFlyBrain)
+`HTML` · ⭐ 6 · updated today
 
-Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
-`Python` · updated today
-
-Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
+Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible projects: network analysis, simulation, 3D viz, and trained ML models (cell-type classification 88%, link prediction 0.97 AUC)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 🔹 [readback](https://github.com/ROHITCRAFTSYT/readback)
@@ -79,12 +69,22 @@ Benchmark, data and baselines for Readback-Guard: a small open model that catche
 Catches readback errors between air traffic controllers and pilots, using Meta's Muse models. Meta Global AI Developer Hackathon 2026.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-#### 🔹 [FruitFlyBrain](https://github.com/ROHITCRAFTSYT/FruitFlyBrain)
-`HTML` · ⭐ 6 · updated today
+#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
+`Python` · updated yesterday
 
-Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible projects: network analysis, simulation, 3D viz, and trained ML models (cell-type classification 88%, link prediction 0.97 AUC)
+Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
+`Python` · updated yesterday
+
+Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
 
 </td>
 </tr>
@@ -92,7 +92,7 @@ Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible project
 <td width="50%" valign="top">
 
 #### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
-`Kotlin` · updated today
+`Kotlin` · updated yesterday
 
 Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
 
@@ -100,7 +100,7 @@ Paath: an offline reading tutor that listens. Live word-by-word reading-fluency 
 <td width="50%" valign="top">
 
 #### 🔹 [aura](https://github.com/ROHITCRAFTSYT/aura)
-`TypeScript` · updated 3d ago
+`TypeScript` · updated 4d ago
 
 Aura — AI social-skills companion for autistic & neurodiverse youth (Youth Code x AI hackathon)
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Thu, 17 Dec 2026 12:26:49 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Fri, 18 Dec 2026 12:01:30 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

@@ -73,36 +73,36 @@ Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible project
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
-`Python` · updated today
-
-Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
-
-</td>
-<td width="50%" valign="top">
-
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
 `Python` · updated today
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
 </td>
+<td width="50%" valign="top">
+
+#### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
+`Kotlin` · updated today
+
+Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [SOC-Triage-Gym](https://github.com/ROHITCRAFTSYT/SOC-Triage-Gym)
-`Python` · ⭐ 6 · updated today
+#### 🔹 [composio-takehome](https://github.com/ROHITCRAFTSYT/composio-takehome)
+`HTML` · updated today
 
-A production-grade OpenEnv-compliant reinforcement learning environment simulating a Security Operations Center (SOC) analyst workflow.
+Agent pipeline that researches 100 apps for AI-agent toolkit buildability, with verification loops and a case-study page.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
-`Python` · updated 3d ago
+#### 🔹 [MoneyVerse](https://github.com/ROHITCRAFTSYT/MoneyVerse)
+`TypeScript` · updated today
 
-Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
+MoneyVerse is an engaging, game-powered web app that teaches teenagers budgeting, crypto basics, investments, and trending money news—while providing a secure personal dashboard to track real monthly expenses, store transaction data in a robust database, and generate on-demand spending graphs.
 
 </td>
 </tr>
@@ -235,11 +235,11 @@ Real usage, aggregated across every public repo — computed automatically, not 
 
 <!-- LANG_BREAKDOWN:START -->
 ```text
-Python            █████████░░░░░░░░░  49.0%
-HTML              ████░░░░░░░░░░░░░░  19.6%
-TypeScript        ██░░░░░░░░░░░░░░░░  11.8%
-JavaScript        █░░░░░░░░░░░░░░░░░   7.2%
-Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.5%
+Python            █████████░░░░░░░░░  49.5%
+HTML              ███░░░░░░░░░░░░░░░  19.4%
+TypeScript        ██░░░░░░░░░░░░░░░░  11.7%
+JavaScript        █░░░░░░░░░░░░░░░░░   7.1%
+Jupyter Notebook  █░░░░░░░░░░░░░░░░░   6.4%
 CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 ```
 <!-- LANG_BREAKDOWN:END -->
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Sun, 20 Dec 2026 11:41:17 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Mon, 21 Dec 2026 14:21:17 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

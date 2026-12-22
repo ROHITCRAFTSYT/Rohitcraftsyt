@@ -74,7 +74,7 @@ Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible project
 <td width="50%" valign="top">
 
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated today
+`Python` · updated yesterday
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
@@ -82,7 +82,7 @@ Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices 
 <td width="50%" valign="top">
 
 #### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
-`Kotlin` · updated today
+`Kotlin` · updated yesterday
 
 Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
 
@@ -92,7 +92,7 @@ Paath: an offline reading tutor that listens. Live word-by-word reading-fluency 
 <td width="50%" valign="top">
 
 #### 🔹 [composio-takehome](https://github.com/ROHITCRAFTSYT/composio-takehome)
-`HTML` · updated today
+`HTML` · updated yesterday
 
 Agent pipeline that researches 100 apps for AI-agent toolkit buildability, with verification loops and a case-study page.
 
@@ -100,7 +100,7 @@ Agent pipeline that researches 100 apps for AI-agent toolkit buildability, with 
 <td width="50%" valign="top">
 
 #### 🔹 [MoneyVerse](https://github.com/ROHITCRAFTSYT/MoneyVerse)
-`TypeScript` · updated today
+`TypeScript` · updated yesterday
 
 MoneyVerse is an engaging, game-powered web app that teaches teenagers budgeting, crypto basics, investments, and trending money news—while providing a secure personal dashboard to track real monthly expenses, store transaction data in a robust database, and generate on-demand spending graphs.
 
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Mon, 21 Dec 2026 14:21:17 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Tue, 22 Dec 2026 13:32:44 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

@@ -55,54 +55,54 @@ achievements:
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [readback](https://github.com/ROHITCRAFTSYT/readback)
-`Python` · updated today
-
-Catches readback errors between air traffic controllers and pilots, using Meta's Muse models. Meta Global AI Developer Hackathon 2026.
-
-</td>
-<td width="50%" valign="top">
-
 #### 🔹 [FruitFlyBrain](https://github.com/ROHITCRAFTSYT/FruitFlyBrain)
 `HTML` · ⭐ 6 · updated today
 
 Complete Drosophila brain connectome (3.5M synapses) with 8 reproducible projects: network analysis, simulation, 3D viz, and trained ML models (cell-type classification 88%, link prediction 0.97 AUC)
 
 </td>
+<td width="50%" valign="top">
+
+#### 🔹 [readback](https://github.com/ROHITCRAFTSYT/readback)
+`Python` · updated today
+
+Catches readback errors between air traffic controllers and pilots, using Meta's Muse models. Meta Global AI Developer Hackathon 2026.
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+#### 🔹 [Loco-RAG](https://github.com/ROHITCRAFTSYT/Loco-RAG)
+`Python` · updated today
+
+Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollama/LM Studio + FastAPI + React. Hybrid retrieval, citations, ChromaDB/LanceDB. 100% local.
+
+</td>
+<td width="50%" valign="top">
+
 #### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated yesterday
+`Python` · updated 2d ago
 
 Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
 </td>
-<td width="50%" valign="top">
-
-#### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
-`Kotlin` · updated yesterday
-
-Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [composio-takehome](https://github.com/ROHITCRAFTSYT/composio-takehome)
-`HTML` · updated yesterday
+#### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
+`Kotlin` · updated 2d ago
 
-Agent pipeline that researches 100 apps for AI-agent toolkit buildability, with verification loops and a case-study page.
+Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [MoneyVerse](https://github.com/ROHITCRAFTSYT/MoneyVerse)
-`TypeScript` · updated yesterday
+#### 🔹 [composio-takehome](https://github.com/ROHITCRAFTSYT/composio-takehome)
+`HTML` · updated 2d ago
 
-MoneyVerse is an engaging, game-powered web app that teaches teenagers budgeting, crypto basics, investments, and trending money news—while providing a secure personal dashboard to track real monthly expenses, store transaction data in a robust database, and generate on-demand spending graphs.
+Agent pipeline that researches 100 apps for AI-agent toolkit buildability, with verification loops and a case-study page.
 
 </td>
 </tr>
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Tue, 22 Dec 2026 13:32:44 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 23 Dec 2026 13:10:05 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>

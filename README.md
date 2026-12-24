@@ -81,28 +81,28 @@ Privacy-first local LLM chat with RAG, agents, memory, web search & voice. Ollam
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
-`Python` · updated 2d ago
+#### 🔹 [readback-guard](https://github.com/ROHITCRAFTSYT/readback-guard)
+`Python` · updated today
 
-Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
+Benchmark, data and baselines for Readback-Guard: a small open model that catches ATC readback errors (Adaption Adaptive Intelligence Challenge)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
-`Kotlin` · updated 2d ago
+#### 🔹 [sixhour](https://github.com/ROHITCRAFTSYT/sixhour)
+`Python` · updated 3d ago
 
-Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
+Breach-clock copilot: from raw logs to a CERT-In report and DPDP breach notices inside the legal deadline. Gemini + Google Cloud.
 
 </td>
 <td width="50%" valign="top">
 
-#### 🔹 [composio-takehome](https://github.com/ROHITCRAFTSYT/composio-takehome)
-`HTML` · updated 2d ago
+#### 🔹 [paath](https://github.com/ROHITCRAFTSYT/paath)
+`Kotlin` · updated 3d ago
 
-Agent pipeline that researches 100 apps for AI-agent toolkit buildability, with verification loops and a case-study page.
+Paath: an offline reading tutor that listens. Live word-by-word reading-fluency scoring on any printed page (Android, on-device OCR + speech).
 
 </td>
 </tr>
@@ -259,7 +259,7 @@ CSS               ░░░░░░░░░░░░░░░░░░   2.2%
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=120&section=footer" width="100%"/>
 
 <!-- UPDATED:START -->
-<sub>🤖 Auto-updated from live GitHub data · last refreshed Wed, 23 Dec 2026 13:10:05 GMT</sub>
+<sub>🤖 Auto-updated from live GitHub data · last refreshed Thu, 24 Dec 2026 13:18:21 GMT</sub>
 <!-- UPDATED:END -->
 
 </div>
